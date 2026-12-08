@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/shiivvxm/LEETCODE/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/shiivvxm/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/shiivvxm/LEETCODE/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/shiivvxm/LEETCODE/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shiivvxm/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/shiivvxm/LEETCODE/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/shiivvxm/LEETCODE/tree/master/0169-majority-element) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/shiivvxm/LEETCODE/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/shiivvxm/LEETCODE/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/shiivvxm/LEETCODE/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/shiivvxm/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/shiivvxm/LEETCODE/tree/master/0231-power-of-two) |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/shiivvxm/LEETCODE/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/shiivvxm/LEETCODE/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/shiivvxm/LEETCODE/tree/master/0257-binary-tree-paths) |
 | [2305-fair-distribution-of-cookies](https://github.com/shiivvxm/LEETCODE/tree/master/2305-fair-distribution-of-cookies) |
 ## Algorithm X
