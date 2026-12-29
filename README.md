@@ -392,4 +392,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shiivvxm/LEETCODE/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/shiivvxm/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/shiivvxm/LEETCODE/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
